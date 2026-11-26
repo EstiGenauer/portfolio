@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Esther Genauer | DevOps &amp; Cloud Engineer</title>
+    <meta name="description" content="Esther Genauer, DevOps & Cloud Engineer. AWS platforms with Terraform, GitHub Actions CI/CD, Kubernetes, Helm and observability." />
+    <meta property="og:title" content="Esther Genauer | DevOps & Cloud Engineer" />
+    <meta property="og:description" content="AWS, Terraform, Kubernetes, CI/CD and observability: projects and experience." />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="nav" id="nav">
+      <a class="brand" href="#top" aria-label="Home"><span class="brand-mark">EG</span><span class="brand-dot"></span></a>
+      <button type="button" class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Menu">
+        <span></span><span></span>
+      </button>
+      <nav class="nav-links" id="navLinks" aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+        <a class="btn btn-small" href="cv.html" target="_blank" rel="noopener">CV</a>
+      </nav>
+    </header>
+
+    <main id="main">
+      <!-- HERO -->
+      <section class="hero" id="top">
+        <div class="hero-grid">
+          <div class="hero-text reveal">
+            <p class="status"><span class="pulse"></span><span id="status"></span></p>
+            <h1><span id="name">Esther Genauer</span><span class="role" id="role">DevOps &amp; Cloud Engineer</span></h1>
+            <p class="tagline" id="tagline"></p>
+            <div class="hero-cta">
+              <a class="btn" href="#projects">See my work</a>
+              <a class="btn btn-ghost" href="cv.html" target="_blank" rel="noopener">View CV</a>
+            </div>
+            <div class="socials" id="heroSocials"></div>
+          </div>
+
+          <section class="terminal reveal" aria-label="Terminal summary">
+            <div class="term-bar"><i></i><i></i><i></i><span>esther@prod ~ </span></div>
+            <pre class="term-body" id="term"></pre>
+          </section>
+        </div>
+        <ul class="stats reveal" id="stats"></ul>
+      </section>
+
+      <!-- ABOUT -->
+      <section class="section" id="about">
+        <h2 class="section-title reveal"><span class="idx">01</span>About</h2>
+        <div class="about reveal" id="aboutText"></div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="section" id="projects">
+        <h2 class="section-title reveal"><span class="idx">02</span>Projects</h2>
+        <div class="projects" id="projectList"></div>
+        <article class="building reveal" id="building"></article>
+      </section>
+
+      <!-- SKILLS -->
+      <section class="section" id="skills">
+        <h2 class="section-title reveal"><span class="idx">03</span>Skills</h2>
+        <div class="skills" id="skillList"></div>
+      </section>
+
+      <!-- EXPERIENCE -->
+      <section class="section" id="experience">
+        <h2 class="section-title reveal"><span class="idx">04</span>Experience</h2>
+        <ol class="timeline" id="timeline"></ol>
+        <div class="edu-grid">
+          <div class="card reveal">
+            <h3>Education</h3>
+            <ul class="edu" id="education"></ul>
+          </div>
+          <div class="card reveal">
+            <h3>Certifications</h3>
+            <ul class="certs" id="certs"></ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section class="section contact" id="contact">
+        <h2 class="section-title reveal"><span class="idx">05</span>Contact</h2>
+        <div class="contact-box reveal">
+          <p class="contact-lead">Looking for a DevOps engineer who builds infrastructure you can trust? Let's talk.</p>
+          <div class="contact-links" id="contactLinks"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>© <span id="year"></span> Esther Genauer · Static site deployed on Vercel · Validated by GitHub Actions</p>
+    </footer>
+
+    <script src="data.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>

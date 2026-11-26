@@ -1,0 +1,209 @@
+<title>Esther Genauer | CV</title>
+<style>
+:root{
+  --bg:#f6f7f9;
+  --paper:#ffffff;
+  --ink:#1c2430;
+  --ink-2:#48505c;
+  --ink-3:#7a8290;
+  --rule:#dde1e7;
+  --navy:#1a3a5c;
+  --navy-soft:#eaf0f6;
+  --accent:#2f6690;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#14171c; --paper:#1b1f26; --ink:#e8eaee; --ink-2:#b7bcc5; --ink-3:#848c98;
+    --rule:#2c323c; --navy:#a9c6e0; --navy-soft:#20293380; --accent:#8fc0e6;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#14171c; --paper:#1b1f26; --ink:#e8eaee; --ink-2:#b7bcc5; --ink-3:#848c98;
+  --rule:#2c323c; --navy:#a9c6e0; --navy-soft:#20293380; --accent:#8fc0e6;
+}
+*{box-sizing:border-box}
+body{
+  background:var(--bg);
+  color:var(--ink);
+  font-family:'Source Sans 3', -apple-system, 'Segoe UI', sans-serif;
+  padding-inline:20px;
+  padding-block:36px;
+  line-height:1.5;
+}
+.sheet{
+  max-width:800px;
+  margin-inline:auto;
+  background:var(--paper);
+  border:1px solid var(--rule);
+  border-radius:10px;
+  padding:44px clamp(22px,5vw,56px);
+  box-shadow:0 1px 2px rgba(20,25,40,.05), 0 12px 32px -16px rgba(20,25,40,.15);
+}
+header{text-align:center;margin-bottom:22px}
+h1{
+  font-family:'Source Serif 4', Georgia, serif;
+  font-size:clamp(26px,4vw,32px);
+  color:var(--navy);
+  margin:0 0 4px;
+  letter-spacing:.01em;
+}
+.role{font-size:15px;color:var(--ink-2);font-weight:600;margin-bottom:8px}
+.contact{font-size:13px;color:var(--ink-3);display:flex;flex-wrap:wrap;justify-content:center;gap:6px 14px}
+.contact a{color:var(--accent);text-decoration:none}
+.contact a:hover{text-decoration:underline}
+.contact .sep{color:var(--rule)}
+
+section{margin-top:24px}
+h2{
+  font-family:'Source Serif 4', Georgia, serif;
+  font-size:13.5px;
+  letter-spacing:.11em;
+  text-transform:uppercase;
+  color:var(--navy);
+  margin:0 0 10px;
+  padding-bottom:6px;
+  border-bottom:1.5px solid var(--navy-soft);
+}
+p{margin:0;color:var(--ink-2);font-size:14px}
+
+.skills{display:flex;flex-direction:column;gap:5px;font-size:13.5px;color:var(--ink-2)}
+.skills b{color:var(--ink);font-weight:700}
+
+.entry{margin-bottom:16px}
+.entry:last-child{margin-bottom:0}
+.entry-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
+.entry-title{font-weight:700;font-size:14.5px;color:var(--ink)}
+.entry-org{font-weight:600;color:var(--accent)}
+.entry-date{font-size:12.5px;color:var(--ink-3);white-space:nowrap;font-variant-numeric:tabular-nums}
+.entry-sub{font-size:12.5px;color:var(--ink-3);margin-top:1px}
+.entry-sub a{color:var(--ink-3)}
+ul{margin:7px 0 0;padding-left:18px;display:flex;flex-direction:column;gap:4px}
+li{font-size:13.5px;color:var(--ink-2)}
+li::marker{color:var(--ink-3)}
+
+.edu-entry{margin-bottom:10px}
+.edu-entry:last-child{margin-bottom:0}
+.edu-school{font-weight:700;font-size:14px;color:var(--ink)}
+.edu-date{font-size:12.5px;color:var(--ink-3)}
+.edu-detail{font-size:13px;color:var(--ink-2);margin-top:2px}
+
+.langs{font-size:13.5px;color:var(--ink-2)}
+.langs b{color:var(--ink)}
+
+@media print{
+  body{background:#fff;padding:0}
+  .sheet{box-shadow:none;border:none;border-radius:0;padding:0}
+}
+</style>
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,500;8..60,700&family=Source+Sans+3:wght@400;600;700&display=swap">
+
+<div class="sheet">
+
+  <header>
+    <h1>Esther Genauer</h1>
+    <div class="role">DevOps &amp; Cloud Engineer</div>
+    <div class="contact">
+      <a href="mailto:EstherGenauer@gmail.com">EstherGenauer@gmail.com</a>
+      <span class="sep">&middot;</span>
+      <a href="https://github.com/EstiGenauer" target="_blank" rel="noopener">GitHub</a>
+      <span class="sep">&middot;</span>
+      <span>Hebrew &amp; English</span>
+    </div>
+  </header>
+
+  <section>
+    <h2>Profile</h2>
+    <p>DevOps &amp; Cloud Engineer with hands-on experience building AWS infrastructure and CI/CD pipelines for a startup platform (GEMIT Diamonds), in a two-person DevOps team supporting two development teams. Skilled in Terraform, AWS, GitHub Actions (GitOps), Docker, Kubernetes, Linux, and Python, with a software development background. Uses AI-assisted tools (Claude Code, Cursor, Gemini) to accelerate development and troubleshooting.</p>
+  </section>
+
+  <section>
+    <h2>Technical Skills</h2>
+    <div class="skills">
+      <div><b>Cloud &amp; Monitoring:</b> AWS (CERTIFIED), Grafana, Prometheus, Loki, ELK Stack</div>
+      <div><b>IaC &amp; Containers:</b> Terraform, Ansible, Docker, Kubernetes, Helm</div>
+      <div><b>CI/CD &amp; Version Control:</b> GitHub Actions, Azure DevOps, Git</div>
+      <div><b>Networking &amp; Security:</b> TCP/IP, DNS, SSH, PKI / Certificates, Cryptography, Nginx, Apache</div>
+      <div><b>Programming &amp; Scripting:</b> Python, Bash, PowerShell, C, C#, Java, SQL</div>
+      <div><b>Methodologies:</b> Agile/Scrum, Kanban, Jira</div>
+      <div><b>Other:</b> Linux, WSL; AI tools: Claude Code, Cursor, Google Gemini, Base44, Salesforce, SAP, N8N</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Experience</h2>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="entry-title">DevOps Engineer <span class="entry-org">&middot; GEMIT Diamonds &ndash; Diamond Trade-Finance Startup</span></span>
+        <span class="entry-date">2026&ndash;Present</span>
+      </div>
+      <ul>
+        <li>Two-person DevOps team serving two systems and two development teams (Core and Compliance); primary owner of the Core system's infrastructure and the Git workflow.</li>
+        <li>Built the AWS platform with Terraform: VPC, ALB, ECS Fargate, RDS PostgreSQL, S3 + CloudFront, secured with IAM roles, private database, and SSM.</li>
+        <li>Designed GitOps-style CI/CD with GitHub Actions and OIDC: staging/production environments, DB migrations before rolling deploys, health checks, and automated quality checks (linting, tests, typechecking).</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="entry-title">DevOps Engineering Intern (Practicum) <span class="entry-org">&middot; AWS Infrastructure for SBL</span></span>
+        <span class="entry-date">2026</span>
+      </div>
+      <div class="entry-sub">GitHub</div>
+      <ul>
+        <li>Designed AWS infrastructure for a SaaS platform: reusable Terraform modules, CodePipeline/CodeBuild CI/CD, and CloudWatch/Grafana monitoring.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="entry-title">Private Tutor <span class="entry-org">&middot; Mathematics &amp; Computer Science</span></span>
+        <span class="entry-date">2023&ndash;present</span>
+      </div>
+      <ul>
+        <li>Teach high school students C#, .NET, OOP fundamentals, and 4&ndash;5 unit Mathematics.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Projects</h2>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="entry-title">DevOps Microservices Platform <span class="entry-org">&middot; app-translator</span></span>
+        <span class="entry-date">2025</span>
+      </div>
+      <div class="entry-sub">See My Work &middot; GitHub</div>
+      <p style="margin-top:4px">Containerized a multi-service app with Docker, ran it on Kubernetes with Helm, and deployed it on AWS (S3, EC2); built GitHub Actions CI/CD and Prometheus &amp; Grafana monitoring.</p>
+    </div>
+
+    <div class="entry">
+      <div class="entry-head">
+        <span class="entry-title">Recipe Management Desktop App</span>
+        <span class="entry-date">2023</span>
+      </div>
+      <div class="entry-sub">C#, WPF, WCF, SQL Server &middot; GitHub</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Education &amp; Certifications</h2>
+    <div class="edu-entry">
+      <div class="edu-school">DevOps Engineering &amp; Technology Systems Management <span class="edu-date">&middot; Mercaz Beit Yaakov Seminary &middot; 2024&ndash;2026</span></div>
+      <div class="edu-detail">Certifications: Practical Engineer in Industrial Engineering &amp; Management (MAHAT); ISTQB; Business Automation (n8n). AWS certified.</div>
+      <div class="edu-detail">Also studied: Product &amp; Project Management, Cost Accounting, Marketing, ERP, CRM, Salesforce.</div>
+    </div>
+    <div class="edu-entry">
+      <div class="edu-school">Pninei Chein High School <span class="edu-date">&middot; 2020&ndash;2024</span></div>
+      <div class="edu-detail">Full Bagrut with honors &mdash; Computer Science (11 units), Mathematics (5 units), English (5 units)</div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Languages</h2>
+    <div class="langs"><b>Hebrew</b> &mdash; Native &nbsp;&middot;&nbsp; <b>English</b> &mdash; Native-level</div>
+  </section>
+
+</div>
