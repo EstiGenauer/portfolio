@@ -14,9 +14,11 @@
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
     <link rel="stylesheet" href="doodles.css" />
+    <link rel="stylesheet" href="journey.css" />
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
+    <div class="deploy-bar" id="deployBar" aria-hidden="true"><div class="db-fill"></div><span class="db-label">deploying… 0%</span></div>
 
     <header class="nav" id="nav">
       <a class="brand" href="#top" aria-label="Home"><span class="brand-mark">EG</span><span class="brand-dot"></span></a>
@@ -49,13 +51,42 @@
             <div class="socials" id="heroSocials"></div>
           </div>
 
-          <section class="terminal reveal" aria-label="Terminal summary">
-            <div class="term-bar"><i></i><i></i><i></i><span>esther@prod ~ </span></div>
-            <pre class="term-body" id="term"></pre>
-          </section>
+          <div class="avatar-wrap reveal">
+            <div class="orbit" aria-hidden="true">
+              <span class="orbit-badge ob1" data-icon="helm"></span>
+              <span class="orbit-badge ob2" data-icon="cloud"></span>
+              <span class="orbit-badge ob3" data-icon="rocket"></span>
+              <span class="orbit-badge ob4" data-icon="box"></span>
+            </div>
+            <div class="orbit orbit-2" aria-hidden="true">
+              <span class="orbit-badge ob5" data-icon="git"></span>
+              <span class="orbit-badge ob6" data-icon="shield"></span>
+            </div>
+            <div class="avatar">
+              <picture>
+                <source srcset="assets/avatar.webp" type="image/webp" />
+                <img src="assets/avatar.jpg" width="720" height="720" alt="Illustration of Esther at her desk with cloud, Docker, Kubernetes and Terraform diagrams on her screens, and a lot of donuts" />
+              </picture>
+            </div>
+            <span class="hi-bubble" aria-hidden="true">Hi! I ship things to the cloud <span class="wave">👋</span></span>
+            <span class="donut" aria-hidden="true">🍩</span>
+          </div>
         </div>
         <ul class="stats reveal" id="stats"></ul>
         <ol class="pipeline reveal" id="pipeline" aria-hidden="true"></ol>
+        <a class="scroll-cue" href="#journey"><span class="mouse" aria-hidden="true"></span>scroll to deploy</a>
+      </section>
+
+      <!-- DEPLOY JOURNEY -->
+      <section class="journey" id="journey" aria-labelledby="journeyTitle">
+        <div class="journey-sticky">
+          <div class="journey-head">
+            <h2 id="journeyTitle">How I ship <span>· scroll to deploy</span></h2>
+            <span class="meter" id="journeyMeter">step 1/6</span>
+          </div>
+          <div class="scene" id="scene"></div>
+          <ol class="steps" id="steps"></ol>
+        </div>
       </section>
 
       <!-- ABOUT -->
@@ -114,5 +145,6 @@
 
     <script src="data.js"></script>
     <script src="main.js"></script>
+    <script src="journey.js"></script>
   </body>
 </html>

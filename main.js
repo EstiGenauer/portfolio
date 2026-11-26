@@ -178,37 +178,7 @@
     el("div", { class: "flyer" }, lineIcon("rocket", "fly-rocket"), el("span", { class: "trail" }))
   );
 
-  // Terminal typing effect
-  const termLines = [
-    { t: "$ whoami", c: "cmd" },
-    { t: S.name.toLowerCase().replace(" ", "-") + " · " + S.role, c: "out" },
-    { t: "$ kubectl get skills -n esther", c: "cmd" },
-    { t: "NAME          STATUS    AGE", c: "head" },
-    { t: "terraform     Running   prod", c: "ok" },
-    { t: "aws           Running   prod", c: "ok" },
-    { t: "github-ci     Running   prod", c: "ok" },
-    { t: "kubernetes    Running   prod", c: "ok" },
-    { t: "k8sgpt        Learning  new", c: "warn" },
-    { t: "$ kubectl rollout status esther", c: "cmd" },
-    { t: "DevOps Engineer · successfully rolled out 🚀", c: "out" },
-  ];
-  const term = $("term");
   const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  if (reduce) {
-    termLines.forEach((l) => term.append(el("span", { class: l.c, text: l.t + "\n" })));
-  } else {
-    let i = 0;
-    const tick = () => {
-      if (i >= termLines.length) {
-        term.append(el("span", { class: "cursor", text: "▋" }));
-        return;
-      }
-      const l = termLines[i++];
-      term.append(el("span", { class: l.c, text: l.t + "\n" }));
-      setTimeout(tick, l.c === "cmd" ? 520 : 170);
-    };
-    setTimeout(tick, 400);
-  }
 
   /* ---------- CI/CD PIPELINE BAND ---------- */
   const stages = [

@@ -11,6 +11,8 @@ Personal site of a DevOps & Cloud Engineer. Static HTML, CSS and JavaScript with
 | `main.js` | Renders the content from `data.js`, plus the terminal animation, scroll reveal and mobile menu |
 | `styles.css` | Design: layout, colors, typography |
 | `doodles.css` | DevOps doodles: line icons, floating helm wheel, rockets, animated CI/CD pipeline |
+| `journey.js` / `journey.css` | "How I ship": scroll-driven deploy animation (git push → CI → docker → registry → k8s pods → live), deploy progress bar, hero avatar |
+| `assets/` | Profile illustration (webp + jpg) |
 | `cv.html` | CV page (Print → Save as PDF to export) |
 | `.github/workflows/ci.yml` | CI: HTML validation, JS syntax check, broken-link check |
 
