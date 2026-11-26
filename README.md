@@ -9,7 +9,8 @@ Personal site of a DevOps & Cloud Engineer. Static HTML, CSS and JavaScript with
 | `data.js` | **All site content.** Edit this file to change projects, skills or experience. |
 | `index.html` | Page layout |
 | `main.js` | Renders the content from `data.js`, plus the terminal animation, scroll reveal and mobile menu |
-| `styles.css` | Design |
+| `styles.css` | Design: layout, colors, typography |
+| `doodles.css` | DevOps doodles: line icons, floating helm wheel, rockets, animated CI/CD pipeline |
 | `cv.html` | CV page (Print → Save as PDF to export) |
 | `.github/workflows/ci.yml` | CI: HTML validation, JS syntax check, broken-link check |
 

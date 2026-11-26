@@ -11,7 +11,6 @@ window.SITE = {
 
   links: {
     github: "https://github.com/EstiGenauer",
-    linkedin: "", // TODO: paste your LinkedIn URL here
     email: "EstherGenauer@gmail.com",
     cv: "cv.html",
   },
@@ -28,30 +27,47 @@ window.SITE = {
     "I work at the infrastructure layer: Terraform modules, deploy pipelines with migrations and health checks, private networking, and alerts that go to the right people. I come from software development (C#, Python), so I can read the application code I deploy.",
     "These days I'm working on AI in Kubernetes: K8sGPT, AI-assisted diagnostics, and the guardrails AI agents need before they can be trusted in production.",
   ],
+  philosophy:
+    "DevOps is not only about tools. It's about creating reliable systems and improving the way software is delivered.",
+
+  learning: [
+    "AI in Kubernetes (K8sGPT)",
+    "Production Kubernetes patterns",
+    "Platform Engineering",
+    "Advanced AWS architecture",
+    "FinOps & cloud cost",
+    "MLOps foundations",
+  ],
 
   skills: [
     {
       group: "Cloud · AWS",
+      icon: "cloud",
       items: ["ECS Fargate", "RDS PostgreSQL", "VPC & ALB", "S3 + CloudFront", "IAM & OIDC", "WAF", "Secrets Manager", "Elastic Beanstalk", "CodePipeline / CodeBuild", "SSM"],
     },
     {
       group: "IaC & Containers",
-      items: ["Terraform", "Docker", "Kubernetes", "Helm", "Argo CD", "Ansible"],
+      icon: "helm",
+      items: ["Terraform", "Docker", "Kubernetes", "Helm", "Argo CD", "Docker Compose"],
     },
     {
       group: "CI/CD & Security",
+      icon: "shield",
       items: ["GitHub Actions", "GitOps", "Azure DevOps", "Trivy", "TruffleHog", "Git workflows"],
     },
     {
       group: "Observability",
+      icon: "pulse",
       items: ["Prometheus", "Grafana", "Loki", "CloudWatch", "Alerting → Slack", "ELK Stack"],
     },
     {
       group: "Networking & Linux",
+      icon: "terminal",
       items: ["Linux", "TCP/IP", "DNS", "SSH", "PKI / Certificates", "Nginx", "Apache"],
     },
     {
       group: "Code & AI",
+      icon: "sparkle",
       items: ["Python", "Bash", "PowerShell", "C#", "SQL", "Claude Code", "Cursor", "K8sGPT", "n8n"],
     },
   ],
@@ -61,6 +77,7 @@ window.SITE = {
       title: "GEMIT: Core Platform on AWS",
       kind: "Work · Production startup",
       accent: "teal",
+      icon: "cloud",
       summary:
         "AWS platform for a diamond trade-finance marketplace, built from scratch with Terraform. It runs the FastAPI backend on ECS Fargate behind an ALB, a private RDS PostgreSQL database, and a React frontend on S3 + CloudFront.",
       facts: [
@@ -76,6 +93,7 @@ window.SITE = {
       title: "SBL: SaaS Infrastructure & DevSecOps",
       kind: "Practicum · AWS",
       accent: "amber",
+      icon: "shield",
       summary:
         "Staging and production environments for a SaaS platform (FastAPI + React), built as reusable Terraform modules. One Docker image goes through CodePipeline to Elastic Beanstalk, with RDS PostgreSQL behind it.",
       facts: [
@@ -90,6 +108,7 @@ window.SITE = {
       title: "AI Learning Platform on Kubernetes",
       kind: "Project · AI + Microservices",
       accent: "violet",
+      icon: "sparkle",
       summary:
         "A platform that generates personalized lessons with OpenAI GPT-4o. I split it into three microservices (auth, catalog, AI), each with its own database, behind an NGINX API gateway. I own the platform layer; the app code was written with AI.",
       facts: [
@@ -104,6 +123,7 @@ window.SITE = {
       title: "App Translator: GitOps Microservices",
       kind: "Project · Kubernetes",
       accent: "rose",
+      icon: "helm",
       summary:
         "A translation app made of four services: Nginx frontend, Node.js API, LibreTranslate engine and PostgreSQL. It runs on a multi-node Kubernetes cluster and is deployed with Argo CD.",
       facts: [
@@ -122,6 +142,15 @@ window.SITE = {
       "A small always-running shop on Kubernetes that breaks the way real systems break. It has k6 customer traffic, SLO burn-rate pages through Alertmanager, a live customer-impact board, and an append-only incident ledger for blameless post-mortems. K8sGPT is planned as an optional AI-diagnostics layer.",
     status: "Architecture & design docs done · build in progress",
     stack: ["k3d", "Prometheus", "Alertmanager", "Grafana", "Loki", "k6", "K8sGPT"],
+  },
+
+  origin: {
+    title: "Tastes from Home: RecipeBook",
+    kind: "Where it started · Software → DevOps",
+    summary:
+      "My 12th-grade Computer Science final project: a family recipe-sharing app built as a client-server system with WPF, WCF and SQL Server. Later I rebuilt it as a web app with React, Vite and Node.js, with family groups, Hebrew/English support, and Docker Compose with volumes and health checks.",
+    stack: ["C#", "WPF", "WCF", "SQL Server", "React", "Node.js", "Docker Compose"],
+    link: "https://github.com/EstiGenauer/RecipeBook-ClientServer",
   },
 
   experience: [

@@ -13,6 +13,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="doodles.css" />
   </head>
   <body>
     <a class="skip" href="#main">Skip to content</a>
@@ -35,6 +36,7 @@
     <main id="main">
       <!-- HERO -->
       <section class="hero" id="top">
+        <div class="hero-deco" id="heroDeco" aria-hidden="true"></div>
         <div class="hero-grid">
           <div class="hero-text reveal">
             <p class="status"><span class="pulse"></span><span id="status"></span></p>
@@ -53,30 +55,34 @@
           </section>
         </div>
         <ul class="stats reveal" id="stats"></ul>
+        <ol class="pipeline reveal" id="pipeline" aria-hidden="true"></ol>
       </section>
 
       <!-- ABOUT -->
       <section class="section" id="about">
-        <h2 class="section-title reveal"><span class="idx">01</span>About</h2>
+        <h2 class="section-title reveal"><span class="idx">01</span><span class="t-ico" data-icon="terminal"></span>About</h2>
         <div class="about reveal" id="aboutText"></div>
+        <blockquote class="quote reveal"><p id="quote"></p></blockquote>
       </section>
 
       <!-- PROJECTS -->
       <section class="section" id="projects">
-        <h2 class="section-title reveal"><span class="idx">02</span>Projects</h2>
+        <h2 class="section-title reveal"><span class="idx">02</span><span class="t-ico" data-icon="helm"></span>Projects</h2>
         <div class="projects" id="projectList"></div>
         <article class="building reveal" id="building"></article>
+        <article class="origin reveal" id="origin"></article>
       </section>
 
       <!-- SKILLS -->
       <section class="section" id="skills">
-        <h2 class="section-title reveal"><span class="idx">03</span>Skills</h2>
+        <h2 class="section-title reveal"><span class="idx">03</span><span class="t-ico" data-icon="box"></span>Skills</h2>
         <div class="skills" id="skillList"></div>
+        <div class="learning reveal" id="learning"></div>
       </section>
 
       <!-- EXPERIENCE -->
       <section class="section" id="experience">
-        <h2 class="section-title reveal"><span class="idx">04</span>Experience</h2>
+        <h2 class="section-title reveal"><span class="idx">04</span><span class="t-ico" data-icon="git"></span>Experience</h2>
         <ol class="timeline" id="timeline"></ol>
         <div class="edu-grid">
           <div class="card reveal">
@@ -92,16 +98,18 @@
 
       <!-- CONTACT -->
       <section class="section contact" id="contact">
-        <h2 class="section-title reveal"><span class="idx">05</span>Contact</h2>
+        <h2 class="section-title reveal"><span class="idx">05</span><span class="t-ico" data-icon="satellite"></span>Contact</h2>
         <div class="contact-box reveal">
-          <p class="contact-lead">Looking for a DevOps engineer who builds infrastructure you can trust? Let's talk.</p>
+          <div class="launchpad" aria-hidden="true"><span class="lp-rocket" data-icon="rocket"></span><span class="lp-smoke"></span></div>
+          <p class="contact-lead">Looking for a DevOps engineer who builds infrastructure you can trust? Let's ship something together.</p>
           <div class="contact-links" id="contactLinks"></div>
         </div>
       </section>
     </main>
 
     <footer class="footer">
-      <p>© <span id="year"></span> Esther Genauer · Static site deployed on Vercel · Validated by GitHub Actions</p>
+      <p class="foot-cmd">$ kubectl apply -f esther.yaml<br><span>deployment.apps/esther-genauer configured ✓</span></p>
+      <p>© <span id="year"></span> Esther Genauer · Static site on Vercel · Validated by GitHub Actions</p>
     </footer>
 
     <script src="data.js"></script>
